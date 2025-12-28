@@ -1,0 +1,27 @@
+[tools]
+python = "3.12"
+uv = "latest"
+
+[env]
+VIRTUAL_ENV = ".venv"
+
+[tasks.dev]
+description = "Start development server"
+run = "echo 'Development server starting...'"
+
+[tasks.dev]
+description = "Dev task"
+run = "echo 'Running dev...'"
+
+[tasks.test]
+description = "Test task"
+run = "echo 'Running test...'"
+
+[tasks.lint]
+description = "Lint task"
+run = "echo 'Running lint...'"
+
+[tasks.format]
+description = "Format task"
+run = "echo 'Running format...'"
+
